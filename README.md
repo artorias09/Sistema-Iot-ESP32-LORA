@@ -1,6 +1,5 @@
 # Sistema IoT ESP32–LoRa para monitoramento térmico de forno tubular
 
-**Kelvin Thiago de Oliveira — Engenharia Física, EEL-USP**
 
 Sistema de instrumentação experimental para aquisição remota de temperatura durante tratamentos térmicos. Desenvolvido no contexto de pesquisa em materiais para baterias de íons de sódio.
 
